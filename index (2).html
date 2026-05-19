@@ -1,0 +1,2754 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primer Euro Viaje ❤ · Italia &amp; Francia 2026</title>
+  <meta name="description" content="Itinerario completo del viaje por Roma, Salerno, Florencia y París — Mayo y Junio 2026." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,400;1,6..96,500;1,6..96,700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       PRIMER EURO VIAJE ❤
+       Itinerario completo · Mayo - Junio 2026
+       Roma I → Salerno → Florencia → París → Roma II
+       ============================================================ */
+
+    :root {
+      --bg: #F4EEE2;
+      --bg-card: #FBF6EA;
+      --bg-deep: #EEE5D2;
+      --text: #1F1A14;
+      --text-soft: #5C5045;
+      --text-faint: #9D8F7C;
+      --accent: #A8412C;
+      --accent-deep: #7D2E1F;
+      --gold: #B5872E;
+      --gold-soft: #D9B563;
+      --divider: #E2D5BC;
+      --divider-strong: #C9B894;
+      --green-confirmed: #5C7C3E;
+      --amber-pending: #C68F2F;
+
+      --font-display: 'Bodoni Moda', 'Didot', serif;
+      --font-body: 'Newsreader', 'Georgia', serif;
+      --font-emoji: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif;
+
+      --max-width: 1140px;
+      --content-width: 760px;
+      --space-1: 0.5rem;
+      --space-2: 1rem;
+      --space-3: 1.5rem;
+      --space-4: 2rem;
+      --space-5: 3rem;
+      --space-6: 4rem;
+      --space-7: 6rem;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+    body {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(at 20% 30%, rgba(168,65,44,0.03) 0px, transparent 50%),
+        radial-gradient(at 80% 70%, rgba(181,135,46,0.04) 0px, transparent 50%);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.4;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' /%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+      z-index: 1;
+    }
+
+    /* HERO */
+    .hero { position: relative; z-index: 2; padding: var(--space-7) var(--space-3) var(--space-6); text-align: center; max-width: var(--max-width); margin: 0 auto; }
+    .hero__kicker { font-size: 0.8125rem; letter-spacing: 0.32em; text-transform: uppercase; color: var(--accent); font-weight: 500; margin-bottom: var(--space-3); }
+    .hero__title { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.75rem, 8vw, 6rem); line-height: 1; letter-spacing: -0.02em; color: var(--text); margin-bottom: var(--space-3); }
+    .hero__title em { font-style: italic; color: var(--accent); font-weight: 400; }
+    .hero__heart { font-family: var(--font-emoji); font-style: normal; display: inline-block; vertical-align: -0.05em; margin-left: 0.15em; font-size: 0.85em; }
+    .hero__subtitle { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: clamp(1.125rem, 2.2vw, 1.5rem); color: var(--text-soft); margin-bottom: var(--space-4); letter-spacing: 0.01em; }
+    .hero__meta { display: flex; justify-content: center; align-items: center; gap: var(--space-3); font-size: 0.875rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-faint); font-weight: 400; }
+    .hero__meta-sep { width: 1px; height: 14px; background-color: var(--divider-strong); }
+    .hero__divider { width: 80px; height: 1px; background-color: var(--divider-strong); margin: var(--space-4) auto 0; }
+
+    /* NAV */
+    .city-nav { position: sticky; top: 0; z-index: 10; background-color: rgba(244, 238, 226, 0.96); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--divider); padding: var(--space-2) var(--space-3); }
+    .city-nav__inner { max-width: var(--max-width); margin: 0 auto; display: flex; justify-content: center; flex-wrap: wrap; gap: var(--space-4); }
+    .city-nav a { font-family: var(--font-display); font-size: 0.875rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-soft); text-decoration: none; font-weight: 500; padding: var(--space-1) 0; position: relative; transition: color 0.2s ease; }
+    .city-nav a:hover { color: var(--accent); }
+    .city-nav a::after { content: ''; position: absolute; left: 0; bottom: 0; width: 0; height: 1px; background-color: var(--accent); transition: width 0.25s ease; }
+    .city-nav a:hover::after { width: 100%; }
+
+    /* CIUDAD */
+    .city { position: relative; z-index: 2; padding: var(--space-7) var(--space-3); max-width: var(--max-width); margin: 0 auto; }
+    .city__header { text-align: center; margin-bottom: var(--space-6); }
+    .city__number { font-family: var(--font-display); font-style: italic; font-size: 1rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: var(--space-2); }
+    .city__name { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(3rem, 7vw, 5.5rem); color: var(--text); line-height: 1; letter-spacing: -0.01em; margin-bottom: var(--space-3); }
+    .city__dates { font-size: 0.9375rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-faint); font-weight: 400; margin-bottom: var(--space-4); }
+    .city__intro { max-width: var(--content-width); margin: 0 auto var(--space-5); font-size: 1.125rem; line-height: 1.7; color: var(--text-soft); text-align: justify; hyphens: auto; }
+    .city__intro::first-letter { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 4.25rem; line-height: 0.85; float: left; margin: 0.15em 0.12em 0 0; color: var(--accent); }
+
+    .ornament { display: flex; align-items: center; justify-content: center; gap: var(--space-2); margin: var(--space-5) 0; color: var(--gold); }
+    .ornament::before, .ornament::after { content: ''; width: 50px; height: 1px; background: linear-gradient(to right, transparent, var(--gold-soft), transparent); }
+    .ornament__symbol { font-family: var(--font-display); font-size: 1.125rem; font-style: italic; }
+
+    /* City-level controls */
+    .city__controls { max-width: 900px; margin: 0 auto var(--space-3); display: flex; justify-content: flex-end; gap: var(--space-2); }
+    .city__control-btn { background: transparent; border: 1px solid var(--divider-strong); color: var(--text-soft); font-family: var(--font-display); font-style: italic; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.4rem 0.95rem; cursor: pointer; border-radius: 2px; transition: all 0.2s ease; }
+    .city__control-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+    /* DÍAS — colapsables */
+    .days { max-width: 900px; margin: 0 auto; }
+    .day { background-color: var(--bg-card); border: 1px solid var(--divider); border-radius: 2px; margin-bottom: var(--space-4); box-shadow: 0 1px 3px rgba(31, 26, 20, 0.03); overflow: hidden; }
+    .day__summary { list-style: none; cursor: pointer; padding: var(--space-4); display: grid; grid-template-columns: auto 1fr auto; gap: var(--space-3); align-items: center; transition: background-color 0.2s ease; user-select: none; -webkit-tap-highlight-color: transparent; }
+    .day__summary::-webkit-details-marker { display: none; }
+    .day__summary::marker { display: none; }
+    .day__summary:hover { background-color: rgba(168, 65, 44, 0.03); }
+    .day__summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
+    .day[open] .day__summary { border-bottom: 1px solid var(--divider); background-color: rgba(168, 65, 44, 0.025); }
+
+    .day__number { font-family: var(--font-display); font-style: italic; font-weight: 400; font-size: 0.8125rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); white-space: nowrap; }
+    .day__heading { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+    .day__date { font-family: var(--font-display); font-weight: 500; font-size: 1.4rem; line-height: 1.2; color: var(--text); }
+    .day__date em { font-style: italic; color: var(--accent); }
+    .day__theme { font-style: italic; font-size: 0.95rem; color: var(--text-soft); font-weight: 400; line-height: 1.4; }
+
+    .day__indicator { width: 24px; height: 24px; position: relative; flex-shrink: 0; opacity: 0.55; color: var(--text-soft); transition: opacity 0.2s ease, color 0.2s ease; }
+    .day__summary:hover .day__indicator { opacity: 1; color: var(--accent); }
+    .day__indicator::before, .day__indicator::after { content: ''; position: absolute; background-color: currentColor; top: 50%; left: 50%; transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease; }
+    .day__indicator::before { width: 14px; height: 1.5px; transform: translate(-50%, -50%); }
+    .day__indicator::after { width: 1.5px; height: 14px; transform: translate(-50%, -50%); }
+    .day[open] .day__indicator::after { transform: translate(-50%, -50%) rotate(90deg); opacity: 0; }
+    .day[open] .day__indicator { opacity: 1; color: var(--accent); }
+
+    .day__body { padding: var(--space-3) var(--space-4) var(--space-4); animation: dayReveal 0.35s ease-out; }
+    @keyframes dayReveal { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .day__items { display: flex; flex-direction: column; }
+
+    /* Day-level controls */
+    .day__controls { display: flex; justify-content: flex-end; gap: var(--space-2); margin-bottom: 0.5rem; }
+    .day__control-btn { background: transparent; border: 1px solid var(--divider-strong); color: var(--text-soft); font-family: var(--font-display); font-style: italic; font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.3rem 0.75rem; cursor: pointer; border-radius: 2px; transition: all 0.2s ease; }
+    .day__control-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+    /* PARADAS */
+    .item { border-bottom: 1px dotted var(--divider); }
+    .item:last-child { border-bottom: none; }
+    .item__summary { list-style: none; cursor: pointer; padding: 0.875rem 0; display: grid; grid-template-columns: 65px 1fr auto; gap: var(--space-3); align-items: center; transition: background-color 0.2s ease; user-select: none; -webkit-tap-highlight-color: transparent; }
+    .item__summary::-webkit-details-marker { display: none; }
+    .item__summary::marker { display: none; }
+    .item__summary:hover { background-color: rgba(168, 65, 44, 0.03); }
+    .item__summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+    .item__time { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 1rem; color: var(--accent); letter-spacing: 0.02em; }
+    .item__head { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; min-width: 0; }
+    .item__title { font-weight: 500; font-size: 1.0625rem; color: var(--text); line-height: 1.4; }
+    .item__status { display: inline-block; font-size: 0.6875rem; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.18rem 0.55rem; border-radius: 2px; font-weight: 600; }
+    .item__status--confirmed { background-color: rgba(92, 124, 62, 0.12); color: var(--green-confirmed); }
+    .item__status--booking { background-color: rgba(198, 143, 47, 0.14); color: var(--amber-pending); }
+
+    .item__indicator { width: 18px; height: 18px; position: relative; flex-shrink: 0; opacity: 0.5; transition: opacity 0.2s ease, color 0.2s ease; color: var(--text-soft); }
+    .item__summary:hover .item__indicator { opacity: 1; color: var(--accent); }
+    .item__indicator::before, .item__indicator::after { content: ''; position: absolute; background-color: currentColor; top: 50%; left: 50%; transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease; }
+    .item__indicator::before { width: 12px; height: 1.5px; transform: translate(-50%, -50%); }
+    .item__indicator::after { width: 1.5px; height: 12px; transform: translate(-50%, -50%); }
+    .item[open] .item__indicator::after { transform: translate(-50%, -50%) rotate(90deg); opacity: 0; }
+    .item[open] .item__indicator { opacity: 1; color: var(--accent); }
+    .item[open] > .item__summary { background-color: rgba(168, 65, 44, 0.04); }
+
+    .item__body { padding: 0.25rem 0 1.125rem calc(65px + var(--space-3)); animation: itemReveal 0.3s ease-out; }
+    @keyframes itemReveal { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .item__duration { display: block; font-size: 0.8125rem; color: var(--text-faint); font-style: italic; margin-bottom: 0.5rem; }
+    .item__notes { font-size: 0.9375rem; color: var(--text-soft); line-height: 1.6; margin-bottom: 0.5rem; }
+    .item__notes strong { color: var(--accent-deep); font-weight: 600; }
+    .item__map { display: inline-flex; align-items: center; gap: 0.3rem; font-family: var(--font-display); font-style: italic; font-size: 0.8125rem; color: var(--gold); text-decoration: none; letter-spacing: 0.05em; transition: color 0.2s ease; }
+    .item__map:hover { color: var(--accent); }
+    .item__map::before { content: '↗'; font-style: normal; font-size: 0.875rem; }
+
+    /* RESERVAS */
+    .bookings { max-width: var(--content-width); margin: var(--space-6) auto 0; padding-top: var(--space-5); border-top: 1px solid var(--divider); }
+    .bookings__title { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 2rem; text-align: center; color: var(--text); margin-bottom: var(--space-2); }
+    .bookings__subtitle { text-align: center; font-style: italic; color: var(--text-soft); margin-bottom: var(--space-5); font-size: 1rem; }
+    .bookings__grid { display: grid; grid-template-columns: 1fr; gap: var(--space-4); }
+    @media (min-width: 720px) { .bookings__grid { grid-template-columns: 1fr 1fr; } }
+    .booking-col__title { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: 1.25rem; letter-spacing: 0.05em; color: var(--text); margin-bottom: var(--space-3); padding-bottom: var(--space-1); border-bottom: 1px solid var(--divider); display: flex; align-items: center; gap: 0.5rem; }
+    .booking-col__title--confirmed { color: var(--green-confirmed); }
+    .booking-col__title--pending { color: var(--amber-pending); }
+    .booking-col__title-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+    .booking-col__title--confirmed .booking-col__title-dot { background-color: var(--green-confirmed); }
+    .booking-col__title--pending .booking-col__title-dot { background-color: var(--amber-pending); }
+    .booking-list { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); }
+    .booking-list li { display: grid; grid-template-columns: auto 1fr; gap: 0.625rem; align-items: baseline; padding-bottom: var(--space-2); border-bottom: 1px dotted var(--divider); font-size: 0.9375rem; line-height: 1.45; }
+    .booking-list li:last-child { border-bottom: none; }
+    .booking-list__mark { font-family: var(--font-display); font-weight: 700; font-size: 0.9375rem; line-height: 1.45; }
+    .booking-list__mark--check { color: var(--green-confirmed); }
+    .booking-list__mark--dot { color: var(--amber-pending); }
+    .booking-list__content strong { color: var(--text); font-weight: 500; }
+    .booking-list__content span { display: block; font-style: italic; font-size: 0.8125rem; color: var(--text-faint); margin-top: 0.125rem; }
+
+    /* DIVISORES Y FOOTER */
+    .city-divider { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--space-3); position: relative; z-index: 2; }
+    .city-divider__line { border: 0; height: 1px; background: linear-gradient(to right, transparent, var(--divider-strong), transparent); }
+    footer { position: relative; z-index: 2; text-align: center; padding: var(--space-6) var(--space-3) var(--space-5); max-width: var(--max-width); margin: 0 auto; border-top: 1px solid var(--divider); margin-top: var(--space-5); }
+    footer p { font-family: var(--font-display); font-style: italic; color: var(--text-faint); font-size: 0.875rem; letter-spacing: 0.05em; }
+    footer p + p { margin-top: 0.5rem; }
+    footer .heart { font-family: var(--font-emoji); font-style: normal; }
+
+    /* RESPONSIVE */
+    @media (max-width: 640px) {
+      .hero { padding: var(--space-5) var(--space-3) var(--space-4); }
+      .hero__meta { flex-direction: column; gap: 0.5rem; }
+      .hero__meta-sep { display: none; }
+      .city-nav__inner { gap: var(--space-3); }
+      .city-nav a { font-size: 0.75rem; letter-spacing: 0.15em; }
+      .city { padding: var(--space-5) var(--space-3); }
+      .city__controls { justify-content: center; flex-wrap: wrap; }
+      .day__summary { padding: var(--space-3); gap: var(--space-2); }
+      .day__body { padding: var(--space-2) var(--space-3) var(--space-3); }
+      .day__date { font-size: 1.2rem; }
+      .day__theme { font-size: 0.875rem; }
+      .item__summary { grid-template-columns: 50px 1fr auto; gap: var(--space-2); }
+      .item__time { font-size: 0.9375rem; }
+      .item__body { padding-left: calc(50px + var(--space-2)); }
+      .item__title { font-size: 1rem; }
+      .day__controls { justify-content: center; }
+    }
+
+    @media print {
+      body { background: white; }
+      body::before { display: none; }
+      .city-nav { display: none; }
+      .city { page-break-inside: avoid; }
+      .day { page-break-inside: avoid; box-shadow: none; }
+      .day, .item { background: white !important; }
+      .day__indicator, .item__indicator, .city__controls, .day__controls { display: none; }
+      .day__body { display: block !important; padding-top: 0 !important; animation: none; }
+      .item__body { display: block !important; padding-left: calc(65px + var(--space-3)) !important; animation: none; }
+      .day:not([open]) > .day__summary { border-bottom: 1px solid var(--divider); }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <p class="hero__kicker">22 de Mayo &mdash; 6 de Junio · 2026</p>
+    <h1 class="hero__title">Primer <em>Euro</em> Viaje <span class="hero__heart">❤</span></h1>
+    <p class="hero__subtitle">Roma · Salerno · Florencia · París · Roma</p>
+    <div class="hero__meta">
+      <span>16 días</span>
+      <span class="hero__meta-sep"></span>
+      <span>4 ciudades</span>
+      <span class="hero__meta-sep"></span>
+      <span>2 países</span>
+    </div>
+    <div class="hero__divider"></div>
+  </header>
+
+  <nav class="city-nav" aria-label="Navegación entre ciudades">
+    <div class="city-nav__inner">
+      <a href="#roma">Roma</a>
+      <a href="#salerno">Salerno</a>
+      <a href="#florencia">Florencia</a>
+      <a href="#paris">París</a>
+      <a href="#roma-final">Roma · Final</a>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       ROMA I — 23 al 26 de mayo
+       ============================================================ -->
+  <section class="city" id="roma" aria-labelledby="roma-title">
+    <div class="city__header">
+      <p class="city__number">Ciudad I</p>
+      <h2 class="city__name" id="roma-title">Roma</h2>
+      <p class="city__dates">23 al 26 de Mayo</p>
+    </div>
+
+    <p class="city__intro">
+      Cuatro días para entrar en Europa por su capital antigua, donde el Renacimiento alcanzó su
+      monumentalidad mayor. Llegamos un sábado al mediodía después del vuelo desde Santiago con
+      escala en Madrid, y partimos en tren al sur el martes por la tarde. Cada esquina es una
+      clase de historia, de arquitectura, de luz.
+    </p>
+
+    <div class="ornament" aria-hidden="true">
+      <span class="ornament__symbol">&#10086;</span>
+    </div>
+
+    <div class="city__controls">
+      <button class="city__control-btn" type="button" data-action="expand-days">Expandir todos los días</button>
+      <button class="city__control-btn" type="button" data-action="collapse-days">Colapsar todos los días</button>
+    </div>
+
+    <div class="days">
+
+      <!-- DÍA I — SÁBADO 23 -->
+      <details class="day" open>
+        <summary class="day__summary">
+          <span class="day__number">Día I</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Sábado</em> 23 de mayo</h3>
+            <p class="day__theme">Llegada — Trastevere — Galleria Corsini</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">11:10</span>
+                <span class="item__head">
+                  <span class="item__title">Aterrizaje en Fiumicino</span>
+                  <span class="item__status item__status--confirmed">Vuelo</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~1 hora hasta el hospedaje</span>
+                <p class="item__notes">Llegada desde Madrid (escala). Pasaporte, equipaje, salida. Bolt o taxi al hospedaje (~€50-70).</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Fiumicino+Aeroporto" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:30</span>
+                <span class="item__head">
+                  <span class="item__title">Check-in y descanso en el hospedaje</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas — Via Sabiniano 5</span>
+                <p class="item__notes">Check-in (el cuarto puede no estar listo, dejar maletas igualmente), ducha, breve respiro del vuelo.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Via+Sabiniano+5+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:00</span>
+                <span class="item__head"><span class="item__title">Traslado a Trastevere + almuerzo ligero</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Bajada hacia Trastevere en taxi (~€18-22). Almuerzo ligero al aire libre: <em>Forno Trastevere</em>, <em>Pizzeria Ai Marmi</em>, o algo simple en una plaza. Café para mantenerse despiertos.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">16:00</span>
+                <span class="item__head"><span class="item__title">Paseo corto por Trastevere</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Caminata tranquila por callejones empedrados hacia Via della Lungara. Conocer el barrio antes de entrar al museo.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:00</span>
+                <span class="item__head">
+                  <span class="item__title">Galleria Corsini</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 – 2 horas — Via della Lungara 10</span>
+                <p class="item__notes">Caravaggio (<em>San Juan Bautista</em>), Rubens, Beato Angelico, y la alcoba donde murió la reina Cristina de Suecia. Cierra a las 19:00.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Galleria+Corsini+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">19:00</span>
+                <span class="item__head"><span class="item__title">Aperitivo en Trastevere</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Caminar hacia Piazza Santa Maria in Trastevere. Aperol Spritz, Negroni o vino con algo de picar.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:00</span>
+                <span class="item__head"><span class="item__title">Cena en Trastevere</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Opciones suaves para la primera noche: <em>Tonnarello</em>, <em>Osteria der Belli</em>, <em>Da Teo</em>. <strong>Reservar con anticipación.</strong> Volver temprano al hospedaje para descansar.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- DÍA II — DOMINGO 24 -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día II</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Domingo</em> 24 de mayo</h3>
+            <p class="day__theme">Coliseo, Centro Storico y Castel Sant'Angelo al atardecer</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">10:00</span>
+                <span class="item__head">
+                  <span class="item__title">Tour guiado Coliseo + Foro + Palatino</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2,5 horas</span>
+                <p class="item__notes">Recorrido por la Roma antigua. Comienza el día en el corazón arqueológico de la ciudad.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Colosseo+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:45</span>
+                <span class="item__head"><span class="item__title">San Pietro in Vincoli</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">El <em>Moisés</em> de Miguel Ángel, pieza superviviente de la tumba inacabada del Papa Julio II. <strong>Cierra 12:20 – 15:00</strong>, atención al horario.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=San+Pietro+in+Vincoli+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:30</span>
+                <span class="item__head"><span class="item__title">Almuerzo en Monti</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Barrio bohemio. <em>La Carbonara</em> (Via Panisperna), <em>La Taverna dei Fori Imperiali</em> o <em>Alle Carrette</em> para pizza.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:15</span>
+                <span class="item__head"><span class="item__title">Vittoriano (Altare della Patria)</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">45 min</span>
+                <p class="item__notes">Terraza inferior gratis con vista al Foro. La terraza superior con ascensor panorámico cuesta €18.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Altare+della+Patria+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">16:00</span>
+                <span class="item__head"><span class="item__title">Piazza del Campidoglio</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">La plaza diseñada por Miguel Ángel arquitecto, otra faceta del genio.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Piazza+del+Campidoglio+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">16:30</span>
+                <span class="item__head">
+                  <span class="item__title">Panteón</span>
+                  <span class="item__status item__status--booking">Reservar</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">45 min</span>
+                <p class="item__notes">€5. Reservar online en <em>tickets.museiitaliani.it</em> para evitar la cola.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Pantheon+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:15</span>
+                <span class="item__head"><span class="item__title">Piazza Navona</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">45 min</span>
+                <p class="item__notes">Fontana dei Quattro Fiumi de Bernini, frente a la iglesia de Borromini. La rivalidad de los dos genios barrocos congelada en piedra.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Piazza+Navona+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:00</span>
+                <span class="item__head">
+                  <span class="item__title">Castel Sant'Angelo</span>
+                  <span class="item__status item__status--booking">Reservar</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">€20. Última entrada 18:30. <strong>Vista al atardecer desde la terraza superior</strong>, mirando a San Pedro. Reservar online en coopculture.it.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Castel+Sant%27Angelo+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:00</span>
+                <span class="item__head"><span class="item__title">Fontana di Trevi de noche</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">De paso hacia la cena. Iluminada, espectacular. La moneda por sobre el hombro izquierdo.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Fontana+di+Trevi+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:45</span>
+                <span class="item__head"><span class="item__title">Cena en Centro Storico</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Zona Campo de' Fiori. <strong>Reservar</strong>: <em>Pierluigi</em>, <em>Roscioli</em> o <em>Armando al Pantheon</em>.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- DÍA III — LUNES 25 -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día III</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Lunes</em> 25 de mayo</h3>
+            <p class="day__theme">Vaticano: el Alto Renacimiento — tarde de descanso en Trastevere</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">10:00</span>
+                <span class="item__head">
+                  <span class="item__title">Tour guiado Museos Vaticanos</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">3 horas — guiado en español</span>
+                <p class="item__notes">Llegar 9:30. Entrada Corridoio 2. Llevar documento de identidad. Código de vestimenta: hombros y rodillas cubiertos.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Musei+Vaticani+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:00</span>
+                <span class="item__head"><span class="item__title">Basílica de San Pedro</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Entrada lateral directa desde la Sixtina, ventaja del tour guiado. La <em>Piedad</em> de Miguel Ángel, el baldaquino de Bernini, la cúpula opcional.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+San+Pietro+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:30</span>
+                <span class="item__head"><span class="item__title">Almuerzo en Borgo Pio o Prati</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Evitar la Via della Conciliazione (trampa turística). <em>Il Sorpasso</em>, <em>Pizzarium Bonci</em>.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">16:30</span>
+                <span class="item__head"><span class="item__title">Cruce a Trastevere</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">20 min</span>
+                <p class="item__notes">A pie (~25 min) o taxi (~10 min).</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:00</span>
+                <span class="item__head"><span class="item__title">Santa Maria in Trastevere + paseo</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Mosaicos dorados del siglo XII. La basílica cierra a las 20:30. Vagar por los callejones del barrio.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+in+Trastevere" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">19:00</span>
+                <span class="item__head"><span class="item__title">Aperitivo en plaza</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">45 min</span>
+                <p class="item__notes">Tradición romana antes de cenar.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:00</span>
+                <span class="item__head"><span class="item__title">Cena en Trastevere</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes"><em>Da Enzo al 29</em> (el clásico, <strong>reservar con bastante anticipación</strong>). Si ya cenaron ahí el sábado, alternativa: <em>Tonnarello</em> o <em>Da Teo</em>.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- DÍA IV — MARTES 26 (mañana en Roma + tren) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día IV</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Martes</em> 26 de mayo</h3>
+            <p class="day__theme">Mañana en Esquilino — Tren a Salerno (14:26)</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:00</span>
+                <span class="item__head"><span class="item__title">Desayuno y empacar</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Revisar que no falte nada antes del check-out.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">10:00</span>
+                <span class="item__head"><span class="item__title">Check-out del hospedaje</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min — Via Sabiniano 5</span>
+                <p class="item__notes">Confirmar horario de check-out con anticipación.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:00</span>
+                <span class="item__head"><span class="item__title">Pedir Bolt o Taxi a Termini</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min — viaje</span>
+                <p class="item__notes">Pedir taxi a las 12:00 (según planificación). Con maletas es más cómodo que metro o bus. Llegada a Termini ~12:30.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Roma+Termini" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:30</span>
+                <span class="item__head"><span class="item__title">Consigna de equipaje + visita rápida</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Dejar maletas en <em>KiPoint</em> (andén 24) o <em>Stow Your Bags</em>. ~€6-8 por bulto. Visita rápida a <strong>Santa Maria Maggiore</strong> (5 min a pie), con sus mosaicos del siglo V.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Maria+Maggiore+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:30</span>
+                <span class="item__head"><span class="item__title">Almuerzo rápido cerca de Termini</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">45 min</span>
+                <p class="item__notes">Algo simple y rápido. Pizza al taglio, panino, café. No alejarse mucho de la estación.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:15</span>
+                <span class="item__head"><span class="item__title">Recoger maletas y al andén</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">10 min</span>
+                <p class="item__notes">Identificar plataforma 15 min antes. Tener pasaje a mano (digital o impreso).</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:26</span>
+                <span class="item__head">
+                  <span class="item__title">Tren Roma Termini → Salerno</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">3 horas — llegada 17:26</span>
+                <p class="item__notes">Frecciarossa / Italo. Adiós a Roma por ahora — volvemos en 9 días.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- RESERVAS ROMA I -->
+    <section class="bookings" aria-labelledby="reservas-roma-i">
+      <h3 class="bookings__title" id="reservas-roma-i">Reservas &amp; pendientes</h3>
+      <p class="bookings__subtitle">Estado actual de las reservas para Roma I</p>
+
+      <div class="bookings__grid">
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--confirmed">
+            <span class="booking-col__title-dot"></span>
+            Confirmadas
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Vuelo SCL → MAD → FCO</strong><span>Viernes 22 · 10:55 → Sábado 23 · 11:10</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Hospedaje — Via Sabiniano 5</strong><span>23 al 26 de mayo</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Galleria Corsini</strong><span>Sábado 23 · 17:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Tour Coliseo + Foro + Palatino</strong><span>Domingo 24 · 10:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Tour Museos Vaticanos (español)</strong><span>Lunes 25 · 10:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Tren Roma → Salerno</strong><span>Martes 26 · 14:26 → 17:26</span></div></li>
+          </ul>
+        </div>
+
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--pending">
+            <span class="booking-col__title-dot"></span>
+            Por reservar
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Panteón</strong><span>€5 · tickets.museiitaliani.it · Domingo 24</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Castel Sant'Angelo</strong><span>€20 · coopculture.it · Domingo 24, 18:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena sábado 23 — Trastevere</strong><span>Tonnarello / Da Teo / Osteria der Belli</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena domingo 24 — Centro Storico</strong><span>Pierluigi / Roscioli / Armando</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena lunes 25 — Trastevere</strong><span>Da Enzo al 29</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <div class="city-divider"><hr class="city-divider__line" /></div>
+
+  <!-- ============================================================
+       SALERNO — 26 al 28 de mayo
+       ============================================================ -->
+  <section class="city" id="salerno" aria-labelledby="salerno-title">
+    <div class="city__header">
+      <p class="city__number">Ciudad II</p>
+      <h2 class="city__name" id="salerno-title">Salerno</h2>
+      <p class="city__dates">26 al 28 de Mayo · Costa Amalfitana</p>
+    </div>
+
+    <p class="city__intro">
+      Tres días en la puerta sur de Italia, base perfecta para descubrir la Costa Amalfitana sin
+      el caos de los pueblos turísticos. Salerno tiene su propio encanto: catedral normanda,
+      antiguo barrio mediterráneo, lungomare al atardecer. Y a sólo 40 minutos en ferry, Amalfi
+      —república marítima medieval, hoy postal del sur italiano.
+    </p>
+
+    <div class="ornament" aria-hidden="true">
+      <span class="ornament__symbol">&#10086;</span>
+    </div>
+
+    <div class="city__controls">
+      <button class="city__control-btn" type="button" data-action="expand-days">Expandir todos los días</button>
+      <button class="city__control-btn" type="button" data-action="collapse-days">Colapsar todos los días</button>
+    </div>
+
+    <div class="days">
+
+      <!-- SALERNO DÍA I — MARTES 26 -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día I</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Martes</em> 26 de mayo</h3>
+            <p class="day__theme">Llegada — Lungomare y primera cena salernitana</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:26</span>
+                <span class="item__head">
+                  <span class="item__title">Llegada estación Salerno Centrale</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">15 min</span>
+                <p class="item__notes">Recoger maletas, salir de la estación.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Salerno+Centrale+station" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:45</span>
+                <span class="item__head"><span class="item__title">Caminata o taxi al hospedaje</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">15 min</span>
+                <p class="item__notes">Caminata de 15 min (1,3 km) o taxi (~€10) si las maletas son pesadas.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:00</span>
+                <span class="item__head">
+                  <span class="item__title">Check-in y descanso</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora — Via Lucio Petrone 49</span>
+                <p class="item__notes">Instalación, ducha, refrescar.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Via+Lucio+Petrone+49+Salerno" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">19:00</span>
+                <span class="item__head"><span class="item__title">Bajada al Lungomare Trieste</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">El <strong>paseo marítimo más bonito del sur de Italia</strong>, con palmeras, vista al golfo, atardecer espectacular en mayo. Caminar sin apuro hasta el centro histórico.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Lungomare+Trieste+Salerno" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:30</span>
+                <span class="item__head"><span class="item__title">Cena en el centro de Salerno</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Cocina campana auténtica: pizza, frutti di mare, mozzarella di bufala. Opciones: <em>Pizzeria Vicolo della Neve</em> (la más antigua de Salerno, 200 años), <em>Trattoria Hostaria Il Brigante</em>, <em>Cicirinella</em>.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- SALERNO DÍA II — MIÉRCOLES 27 (Amalfi) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día II</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Miércoles</em> 27 de mayo</h3>
+            <p class="day__theme">Costa Amalfitana — Ferry a Amalfi, Catedral de Sant'Andrea, Atrani</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">08:00</span>
+                <span class="item__head"><span class="item__title">Desayuno temprano</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">En el hospedaje o en una cafetería camino al puerto. Día largo por delante.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:00</span>
+                <span class="item__head"><span class="item__title">Camino al puerto Molo Manfredi</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">20 min</span>
+                <p class="item__notes">Taxi (~€10) o caminata por el lungomare (1,2 km, 20 min). Buscar la oficina de <em>Travelmar</em> en Piazza della Concordia.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Travelmar+Salerno+ferry" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:30</span>
+                <span class="item__head">
+                  <span class="item__title">Ferry Salerno → Amalfi</span>
+                  <span class="item__status item__status--booking">Reservar</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">40 min · ~€10/persona</span>
+                <p class="item__notes">Travelmar opera cada 1-2 horas en temporada. Reservar en <em>travelmar.it</em>. La travesía es parte de la experiencia: acantilados de la Costa Amalfitana desde el mar. <strong>Verificar horario actualizado</strong> ya que cambia por temporada.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">10:30</span>
+                <span class="item__head"><span class="item__title">Catedral de Sant'Andrea (Amalfi)</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">El alma de Amalfi. Subir la escalinata dramática, ver la fachada bizantino-normanda. Adentro, el <strong>Chiostro del Paradiso</strong> (árabe-normando, siglo XIII), la cripta con las reliquias del apóstol Andrés, el museo diocesano. €3.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Duomo+di+Amalfi" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:00</span>
+                <span class="item__head"><span class="item__title">Paseo por Amalfi y Atrani</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Centro de Amalfi: callejones, tiendas de limoncello, Museo de la Carta. Luego caminar 10 min a <strong>Atrani</strong>, el pueblo siguiente, más tranquilo y auténtico. Plaza con la iglesia de Santa Maria Maddalena.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Atrani+Italy" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:30</span>
+                <span class="item__head"><span class="item__title">Almuerzo en Amalfi o Atrani</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Cocina amalfitana: <strong>scialatielli ai frutti di mare</strong>, pescado fresco. Opciones: <em>Marina Grande</em> (en la playa de Amalfi), <em>Le Arcate</em> (en Atrani, vista mar), <em>A'Paranza</em> (en Atrani, mariscos). Reservar.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:00</span>
+                <span class="item__head"><span class="item__title">Tarde libre — opciones</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2,5 horas</span>
+                <p class="item__notes">A elegir: <strong>(A)</strong> Quedarse en Amalfi/Atrani: playa, gelato, café. <strong>(B)</strong> Ferry rápido a <em>Positano</em> (30 min cada vía) para conocer el pueblo más fotografiado. Apretado pero posible. <strong>(C)</strong> Caminata corta por la <em>Valle delle Ferriere</em> (~1h). Atención al horario del ferry de vuelta.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:30</span>
+                <span class="item__head"><span class="item__title">Ferry de regreso a Salerno</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">40 min</span>
+                <p class="item__notes">Confirmar horario al comprar el ticket de ida. Ferries hacia las 17:00, 18:00 y 19:00.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:30</span>
+                <span class="item__head"><span class="item__title">Regreso al hospedaje y descanso</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Refrescarse después del día de sol y mar.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:00</span>
+                <span class="item__head"><span class="item__title">Cena en Salerno</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Algo tranquilo cerca del hospedaje o en el centro. <em>Mamma Mia Salerno</em> (pizza), <em>Osteria Dedicato a Mio Padre</em>, o simplemente pasta y vino blanco campano.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- SALERNO DÍA III — JUEVES 28 -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día III</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Jueves</em> 28 de mayo</h3>
+            <p class="day__theme">Centro histórico de Salerno — Tren a Florencia (14:45)</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">08:30</span>
+                <span class="item__head"><span class="item__title">Desayuno y empacar</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Última mañana en el sur. Café y cornetto.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:30</span>
+                <span class="item__head"><span class="item__title">Check-out del hospedaje</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">Dejar las maletas en el hospedaje hasta el mediodía, o en consigna de la estación.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">10:00</span>
+                <span class="item__head"><span class="item__title">Duomo de Salerno</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">La <strong>Catedral más importante del sur de Italia</strong>: románico-normanda del siglo XI, construida por Robert Guiscard. El atrio con columnas romanas reutilizadas, los mosaicos del siglo XII, la cripta barroca espectacular con las reliquias de San Mateo (€5 cripta, vale la pena). Joya menos conocida que la de Amalfi pero igual de impresionante.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Duomo+di+Salerno" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">11:00</span>
+                <span class="item__head"><span class="item__title">Via dei Mercanti y centro histórico</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">La calle principal del centro antiguo. Tiendas, palacios, callejones. Posibilidad de comprar limoncello, cerámica de Vietri sul Mare, babà al ron.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Via+dei+Mercanti+Salerno" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:30</span>
+                <span class="item__head"><span class="item__title">Almuerzo cerca de la estación</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Algo rápido y rico. Pizza al taglio o un panino con prosciutto y mozzarella. Despedida del sur con un café o gelato.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:45</span>
+                <span class="item__head"><span class="item__title">Recoger maletas y a la estación</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">45 min</span>
+                <p class="item__notes">Caminata de 15 min a la estación. Estar en el andén 15 min antes.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:45</span>
+                <span class="item__head">
+                  <span class="item__title">Tren Salerno → Florencia</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~4 horas — llegada 18:46 a Firenze S.M.N.</span>
+                <p class="item__notes">Frecciarossa o Italo. Pasaje a mano (digital o impreso).</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- RESERVAS SALERNO -->
+    <section class="bookings" aria-labelledby="reservas-salerno">
+      <h3 class="bookings__title" id="reservas-salerno">Reservas &amp; pendientes</h3>
+      <p class="bookings__subtitle">Estado actual de las reservas para Salerno</p>
+
+      <div class="bookings__grid">
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--confirmed">
+            <span class="booking-col__title-dot"></span>
+            Confirmadas
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Tren Roma → Salerno</strong><span>Martes 26 · 14:26 → 17:26</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Hospedaje — Via Lucio Petrone 49</strong><span>26 al 28 de mayo</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Tren Salerno → Florencia</strong><span>Jueves 28 · 14:45 → 18:46</span></div></li>
+          </ul>
+        </div>
+
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--pending">
+            <span class="booking-col__title-dot"></span>
+            Por reservar
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Ferry Travelmar Salerno ⇄ Amalfi</strong><span>Miércoles 27 · ~€20 ida/vuelta · travelmar.it</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena martes 26 — Salerno</strong></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Almuerzo miércoles 27 — Amalfi/Atrani</strong></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena miércoles 27 — Salerno</strong></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <div class="city-divider"><hr class="city-divider__line" /></div>
+
+  <!-- ============================================================
+       FLORENCIA — 28 al 30 de mayo
+       ============================================================ -->
+  <section class="city" id="florencia" aria-labelledby="florencia-title">
+    <div class="city__header">
+      <p class="city__number">Ciudad III</p>
+      <h2 class="city__name" id="florencia-title">Florencia</h2>
+      <p class="city__dates">28 al 30 de Mayo · Toscana</p>
+    </div>
+
+    <p class="city__intro">
+      La cuna del Renacimiento. Dos noches y un día completo para sumergirnos en el primer
+      Renacimiento florentino donde nació casi todo: Brunelleschi y la perspectiva, Donatello y
+      el David antes del David, los Medici y su mecenazgo, Miguel Ángel aprendiz. El viernes 29
+      es el único día activo: Uffizi por la mañana, Academia por la tarde, ambos ya reservados.
+      El sábado partimos al amanecer hacia París.
+    </p>
+
+    <div class="ornament" aria-hidden="true">
+      <span class="ornament__symbol">&#10086;</span>
+    </div>
+
+    <div class="city__controls">
+      <button class="city__control-btn" type="button" data-action="expand-days">Expandir todos los días</button>
+      <button class="city__control-btn" type="button" data-action="collapse-days">Colapsar todos los días</button>
+    </div>
+
+    <div class="days">
+
+      <!-- FLORENCIA DÍA I — JUEVES 28 (llegada noche) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día I</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Jueves</em> 28 de mayo</h3>
+            <p class="day__theme">Llegada nocturna a Florencia — Paseo corto y cena</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:46</span>
+                <span class="item__head">
+                  <span class="item__title">Llegada Firenze Santa Maria Novella</span>
+                  <span class="item__status item__status--confirmed">Tren</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">15 min hasta el hospedaje</span>
+                <p class="item__notes">La estación principal de Florencia. Salir hacia el centro histórico.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Firenze+Santa+Maria+Novella" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">19:00</span>
+                <span class="item__head"><span class="item__title">Caminata al hospedaje</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">20 min — o taxi €10</span>
+                <p class="item__notes">Caminata por el centro histórico hacia Via dell'Anguillara. Pasaremos cerca del Duomo, del Battistero — primer vistazo a la ciudad.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">19:30</span>
+                <span class="item__head">
+                  <span class="item__title">Check-in</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">45 min — Via dell'Anguillara 6</span>
+                <p class="item__notes">Ubicación privilegiada: 5 min a pie de la Piazza della Signoria y los Uffizi. Ducha y descanso.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Via+dell%27Anguillara+6+Firenze" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:30</span>
+                <span class="item__head"><span class="item__title">Primer paseo: Piazza della Signoria</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">A 5 min a pie. El corazón cívico de Florencia: el Palazzo Vecchio con su torre, la <em>Loggia dei Lanzi</em> (museo a cielo abierto), la copia del <em>David</em>. De noche está iluminada.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Piazza+della+Signoria+Firenze" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">21:00</span>
+                <span class="item__head"><span class="item__title">Cena florentina</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Cocina toscana auténtica. Opciones cerca del hospedaje: <em>Trattoria Sostanza</em> (clásico legendario, reservar), <em>All'Antico Vinaio</em> (panini, casual y famoso), <em>Trattoria ZàZà</em> (clásico turístico pero rico). Para algo más fino: <em>Buca dell'Orafo</em>. Probar la <strong>bistecca alla fiorentina</strong>, los <em>pici al ragù</em>, los <em>crostini di fegatini</em>.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- FLORENCIA DÍA II — VIERNES 29 (Uffizi + Academia) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día II</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Viernes</em> 29 de mayo</h3>
+            <p class="day__theme">El gran día — Uffizi, Duomo, Galería de la Academia (David)</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">08:00</span>
+                <span class="item__head"><span class="item__title">Desayuno temprano</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">En el hospedaje o en un café cercano. Café fuerte: día intenso por delante.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">08:45</span>
+                <span class="item__head"><span class="item__title">Caminata a los Uffizi</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">10 min</span>
+                <p class="item__notes">Llegar 15 min antes de la entrada. Cola separada para reservas.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:00</span>
+                <span class="item__head">
+                  <span class="item__title">Galería de los Uffizi</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">3 horas</span>
+                <p class="item__notes">El museo más importante del Renacimiento. Imperdibles: <em>El nacimiento de Venus</em> y <em>La primavera</em> de Botticelli, <em>La Anunciación</em> de Leonardo, <em>Tondo Doni</em> de Miguel Ángel, los Tizianos, los Caravaggios (<em>Medusa</em>, <em>Baco</em>). Si quieren algo extra: terraza del café con vista al Palazzo Vecchio.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Galleria+degli+Uffizi" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:00</span>
+                <span class="item__head"><span class="item__title">Ponte Vecchio + paseo Arno</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">A 3 min de los Uffizi. El puente medieval con las tiendas de oro, único superviviente de los bombardeos de 1944. Vista del Arno.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Ponte+Vecchio+Firenze" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:30</span>
+                <span class="item__head"><span class="item__title">Almuerzo</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Algo cerca del centro. <em>All'Antico Vinaio</em> (panini, opcionalmente para llevar), <em>Trattoria Marione</em>, <em>Osteria del Cinghiale Bianco</em>. O un schiacciata para comer en una plaza.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:00</span>
+                <span class="item__head"><span class="item__title">Duomo de Florencia — exterior y Battistero</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">La <strong>Cúpula de Brunelleschi</strong>, prodigio de ingeniería renacentista. Subir a la cúpula es posible pero requiere reserva separada y ~1h (y energía). Para esta visita, sugiero solo exterior + interior básico + el <strong>Battistero di San Giovanni</strong> con las <em>Puertas del Paraíso</em> de Ghiberti (las originales están en el Museo dell'Opera del Duomo, las que se ven afuera son copias). Entrada al Duomo es gratis; el Battistero y otros monumentos requieren entrada combinada (€18).</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Duomo+di+Firenze" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:30</span>
+                <span class="item__head"><span class="item__title">Caminata a la Academia</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">15 min</span>
+                <p class="item__notes">5 min a pie desde el Duomo. Llegar con tiempo.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">16:00</span>
+                <span class="item__head">
+                  <span class="item__title">Galería de la Academia</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">El <strong>David</strong> de Miguel Ángel (1501-04, tallado a los 26-29 años). En el mismo pasillo, los <em>Esclavos</em> o <em>Prigioni</em>, las esculturas inacabadas donde se ve cómo Miguel Ángel "liberaba" la figura del bloque. También: instrumentos musicales antiguos, pinturas góticas. <strong>El David solo justifica el viaje.</strong></p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Galleria+dell%27Accademia+Firenze" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:30</span>
+                <span class="item__head"><span class="item__title">Café o aperitivo cerca</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Descanso después de la Academia. <em>Procacci</em> (1885, café histórico) o un Aperol en cualquier plaza.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:30</span>
+                <span class="item__head"><span class="item__title">Atardecer en Piazzale Michelangelo</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Taxi (~€12) o caminata larga (40 min, subida). <strong>La vista panorámica más famosa de Florencia</strong>: el Duomo, el Arno, las colinas toscanas al atardecer. En mayo el sol baja ~20:45. Llevar agua. La iglesia de <em>San Miniato al Monte</em> está 10 min más arriba, vale la pena si tienen energía.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Piazzale+Michelangelo+Firenze" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">21:00</span>
+                <span class="item__head"><span class="item__title">Cena de despedida florentina</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Última noche en Florencia, y madrugada brutal mañana (taxi 3:30 AM). Cena temprana y a dormir. <strong>Cenar ligero</strong> dada la madrugada. Opciones: <em>Trattoria 4 Leoni</em> (Oltrarno, encantador), <em>Coquinarius</em> (centro, vinos), <em>Il Latini</em>. Reservar.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- FLORENCIA DÍA III — SÁBADO 30 (madrugada al aeropuerto) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día III</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Sábado</em> 30 de mayo</h3>
+            <p class="day__theme">Madrugada al aeropuerto — Vuelo a París (vía Zúrich)</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">03:00</span>
+                <span class="item__head"><span class="item__title">Despertar y empacar</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">Madrugada brutal. Empacar lo mínimo dejado para último momento.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">03:30</span>
+                <span class="item__head">
+                  <span class="item__title">Taxi al aeropuerto de Florencia (FLR)</span>
+                  <span class="item__status item__status--booking">Reservar</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes"><strong>Reservar con anticipación</strong> en <a href="https://www.4242.it/en/index.php" target="_blank" rel="noopener">Taxi 4242 Florencia</a>. Algunos hoteles ofrecen este servicio — preguntar al alojamiento.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">04:30</span>
+                <span class="item__head"><span class="item__title">Check-in en aeropuerto FLR</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Aeroporto Amerigo Vespucci. Pequeño y eficiente. Café y desayuno antes del vuelo.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Florence+Airport+Amerigo+Vespucci" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">06:30</span>
+                <span class="item__head">
+                  <span class="item__title">Vuelo Florencia → Zúrich</span>
+                  <span class="item__status item__status--confirmed">Vuelo</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1h 20min — llegada 07:50</span>
+                <p class="item__notes">Primer tramo del vuelo a París con escala en Zúrich.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">07:50</span>
+                <span class="item__head"><span class="item__title">Escala en Zúrich</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~5 horas — siguiente vuelo 12:40</span>
+                <p class="item__notes">Escala larga. Aprovechen para descansar en una de las salas, comer algo, recargar dispositivos. Zúrich es un aeropuerto muy cómodo. Si tienen acceso a salas VIP por la tarjeta o aerolínea, es la mejor opción para descansar.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:40</span>
+                <span class="item__head">
+                  <span class="item__title">Vuelo Zúrich → París CDG</span>
+                  <span class="item__status item__status--confirmed">Vuelo</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~1h 20min — llegada 14:00</span>
+                <p class="item__notes">Segundo tramo. Llegada al aeropuerto Charles de Gaulle.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- RESERVAS FLORENCIA -->
+    <section class="bookings" aria-labelledby="reservas-florencia">
+      <h3 class="bookings__title" id="reservas-florencia">Reservas &amp; pendientes</h3>
+      <p class="bookings__subtitle">Estado actual de las reservas para Florencia</p>
+
+      <div class="bookings__grid">
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--confirmed">
+            <span class="booking-col__title-dot"></span>
+            Confirmadas
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Tren Salerno → Florencia</strong><span>Jueves 28 · 14:45 → 18:46</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Hospedaje — Via dell'Anguillara 6</strong><span>28 al 30 de mayo</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Galería de los Uffizi</strong><span>Viernes 29 · 09:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Galería de la Academia (David)</strong><span>Viernes 29 · 16:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Vuelo Florencia → Zúrich → París</strong><span>Sábado 30 · 06:30 → 14:00 CDG</span></div></li>
+          </ul>
+        </div>
+
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--pending">
+            <span class="booking-col__title-dot"></span>
+            Por reservar
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Taxi 4242 al aeropuerto</strong><span>Sábado 30 · 03:30 AM · 4242.it</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena jueves 28</strong><span>Trattoria Sostanza / All'Antico Vinaio</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena viernes 29</strong><span>Trattoria 4 Leoni / Coquinarius (ligera)</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cúpula Brunelleschi (opcional)</strong><span>Requiere reserva separada si quieren subir</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <div class="city-divider"><hr class="city-divider__line" /></div>
+
+  <!-- ============================================================
+       PARÍS — 30 de mayo al 4 de junio
+       ============================================================ -->
+  <section class="city" id="paris" aria-labelledby="paris-title">
+    <div class="city__header">
+      <p class="city__number">Ciudad IV</p>
+      <h2 class="city__name" id="paris-title">París</h2>
+      <p class="city__dates">30 de Mayo al 4 de Junio · Francia</p>
+    </div>
+
+    <p class="city__intro">
+      Cinco días en la capital del arte y de la modernidad. Después del eje renacentista italiano,
+      París suma otras capas: el clasicismo del Louvre con su Mona Lisa, los impresionistas en
+      Orsay, las grandezas de Versalles, los Nenúfares de Monet en la Orangerie. Y entre todo eso,
+      el café en terrazas, los puentes del Sena, los Marais. El hospedaje en Gare du Nord
+      garantiza llegadas y salidas eficientes.
+    </p>
+
+    <div class="ornament" aria-hidden="true">
+      <span class="ornament__symbol">&#10086;</span>
+    </div>
+
+    <div class="city__controls">
+      <button class="city__control-btn" type="button" data-action="expand-days">Expandir todos los días</button>
+      <button class="city__control-btn" type="button" data-action="collapse-days">Colapsar todos los días</button>
+    </div>
+
+    <div class="days">
+
+      <!-- PARÍS DÍA I — SÁBADO 30 (llegada tarde) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día I</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Sábado</em> 30 de mayo</h3>
+            <p class="day__theme">Llegada desde Florencia (vía Zúrich) — Primera tarde en París</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:00</span>
+                <span class="item__head">
+                  <span class="item__title">Llegada CDG</span>
+                  <span class="item__status item__status--confirmed">Vuelo</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora hasta hospedaje</span>
+                <p class="item__notes">Llegada al aeropuerto Charles de Gaulle.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:30</span>
+                <span class="item__head"><span class="item__title">RER B al centro</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">35 min · €11,80/persona</span>
+                <p class="item__notes">RER B directo desde CDG a Gare du Nord. El hospedaje está a 2 minutos a pie de la estación. Comprar ticket en máquina (tarjeta).</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:30</span>
+                <span class="item__head">
+                  <span class="item__title">Check-in y descanso</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas — 5 Rue du 8 Mai 1945</span>
+                <p class="item__notes">Cerca de Gare du Nord, perfecto para movimientos. Ducha y descanso del vuelo + escala larga.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=5+Rue+du+8+Mai+1945+Paris" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:30</span>
+                <span class="item__head"><span class="item__title">Caminata Le Marais</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Metro a Saint-Paul. <strong>Le Marais</strong> es el barrio judío e histórico de París, con calles medievales, boutiques, galerías, y la <em>Place des Vosges</em> (la más antigua y armoniosa de París). Aperitivo en una terraza.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Place+des+Vosges+Paris" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:00</span>
+                <span class="item__head"><span class="item__title">Cena en Le Marais</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Primera cena parisina. Opciones: <em>Chez Janou</em> (bistró provenzal clásico), <em>Breizh Café</em> (crêperie de calidad), <em>L'As du Fallafel</em> (institución, casual). Para algo más romántico: <em>Café des Musées</em>. <strong>Reservar.</strong></p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- PARÍS DÍA II — DOMINGO 31 (Louvre) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día II</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Domingo</em> 31 de mayo</h3>
+            <p class="day__theme">Louvre — Tuileries — Sena al atardecer</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">07:30</span>
+                <span class="item__head"><span class="item__title">Desayuno y metro al Louvre</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Café y pain au chocolat en el barrio. Metro línea 4 desde Gare du Nord a Châtelet, luego línea 1 a Palais Royal-Musée du Louvre. ~25 min.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:00</span>
+                <span class="item__head">
+                  <span class="item__title">Museo del Louvre</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">4 horas</span>
+                <p class="item__notes">El museo más visitado del mundo. Es inabarcable; conviene definir prioridades: <strong>Ala Denon</strong> (Mona Lisa, Boda de Caná de Veronese, Coronación de Napoleón de David, Victoria de Samotracia, Venus de Milo). <strong>Ala Sully</strong> (antigüedades egipcias, Código de Hammurabi). <strong>Ala Richelieu</strong> (escultura francesa, apartamentos Napoleón III). Bajar al hipogeo del foso medieval. Entrar por la pirámide o por Carrousel.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+du+Louvre" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:00</span>
+                <span class="item__head"><span class="item__title">Almuerzo cerca</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Opciones cerca del Louvre: <em>Café Marly</em> (en el museo, terraza con vista a la pirámide), <em>Verjus Bar à Vins</em>, o algo informal en Rue Saint-Honoré.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:30</span>
+                <span class="item__head"><span class="item__title">Jardín de las Tuileries</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Caminata por los jardines clásicos diseñados por Le Nôtre. Esculturas de Maillol y Rodin. En el extremo: <strong>Place de la Concorde</strong> con el obelisco egipcio y la <strong>Champs-Élysées</strong> hasta el Arco del Triunfo.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Jardin+des+Tuileries+Paris" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">16:00</span>
+                <span class="item__head"><span class="item__title">Paseo por el Sena hasta Notre-Dame</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Bajar al <em>Quai des Tuileries</em>. Caminar por el Sena hacia el este, pasando por la Île de la Cité. Llegar a <strong>Notre-Dame</strong> (reabrió en diciembre 2024 después del incendio). Sainte-Chapelle (vitrales del siglo XIII, opcional, requiere entrada). Cruzar a la <em>Île Saint-Louis</em>: Berthillon (helado legendario).</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Notre-Dame+de+Paris" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:30</span>
+                <span class="item__head"><span class="item__title">Aperitivo en el Barrio Latino</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Quartier Latin: Shakespeare and Company (librería legendaria), Panthéon, Rue Mouffetard. Aperitivo en una terraza.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:30</span>
+                <span class="item__head"><span class="item__title">Cena en Barrio Latino o Saint-Germain</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Opciones: <em>Le Procope</em> (el café más antiguo de París, 1686), <em>Bouillon Racine</em> (Art Nouveau, bistró tradicional, precios buenos), <em>La Méditerranée</em>. <strong>Reservar.</strong></p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- PARÍS DÍA III — LUNES 1 JUNIO (libre) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día III</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Lunes</em> 1 de junio</h3>
+            <p class="day__theme">Día libre — Torre Eiffel, Montmartre o exploración a definir</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:30</span>
+                <span class="item__head"><span class="item__title">Desayuno tranquilo</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Día sin reservas. Empezar sin alarma. Café en el barrio, pain au chocolat, café au lait.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">11:00</span>
+                <span class="item__head"><span class="item__title">Opción A: Torre Eiffel + Trocadéro</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">3-4 horas</span>
+                <p class="item__notes">Metro a Trocadéro (línea 6 o 9). Foto desde la explanada con la Torre de fondo. Bajar a la torre. Subir requiere reserva online (€30 ascensor a la cima, €15-25 niveles inferiores). Sino, verla desde el Campo de Marte. Almuerzo en algún bistró del distrito 7.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Tour+Eiffel" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:00</span>
+                <span class="item__head"><span class="item__title">Opción B (tarde): Montmartre + Sacré-Cœur</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">3-4 horas</span>
+                <p class="item__notes">Metro a Anvers o Abbesses. Subir por las escalinatas o el funicular. Sacré-Cœur en la cima (gratis), vista panorámica. <strong>Place du Tertre</strong> con los pintores. Calles bohemias, Le Mur des Je t'aime, viñedo de Montmartre. Bajada hacia el bohemio Pigalle.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Sacr%C3%A9-C%C5%93ur+Paris" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">19:00</span>
+                <span class="item__head"><span class="item__title">Aperitivo en la zona del hospedaje</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Gare du Nord o Canal Saint-Martin (a 10 min). Le Comptoir Général, terraza al canal.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:30</span>
+                <span class="item__head"><span class="item__title">Cena bistró</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Opciones cerca del hospedaje: <em>Bouillon Pigalle</em> (clásico parisino accesible, no reserva, hacer cola), <em>Le Pantruche</em> (bistró moderno), <em>Chez Casimir</em>.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- PARÍS DÍA IV — MARTES 2 JUNIO (Versalles) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día IV</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Martes</em> 2 de junio</h3>
+            <p class="day__theme">Palacio de Versalles — La grandeza del Rey Sol</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:30</span>
+                <span class="item__head"><span class="item__title">Desayuno y salida a Versalles</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Desayuno temprano. RER C desde Saint-Michel Notre-Dame o Pont de l'Alma hasta <em>Versailles Château Rive Gauche</em> (~40 min, €4 ida).</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">11:30</span>
+                <span class="item__head"><span class="item__title">Llegada a Versalles + cola</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">5 min a pie desde la estación. Cola para entrar al palacio (incluso con reserva). Llevar agua.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Ch%C3%A2teau+de+Versailles" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">12:00</span>
+                <span class="item__head">
+                  <span class="item__title">Palacio de Versalles</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2,5 horas</span>
+                <p class="item__notes">El símbolo del absolutismo francés. <strong>Galería de los Espejos</strong> (la sala más famosa de Europa), Capilla Real, apartamentos del Rey y de la Reina, Salón de la Guerra y de la Paz. Audioguía incluida.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:30</span>
+                <span class="item__head"><span class="item__title">Almuerzo en Versalles</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Restaurantes dentro del dominio: <em>La Petite Venise</em> (en los jardines), <em>Angelina</em> (chocolate caliente legendario). O en el pueblo de Versalles, fuera del palacio.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:30</span>
+                <span class="item__head"><span class="item__title">Jardines de Versalles + Trianón</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2,5 horas</span>
+                <p class="item__notes"><strong>Los jardines son tan icónicos como el palacio.</strong> Diseñados por André Le Nôtre. Acceso gratis los días sin "Espectáculo de Aguas" (verificar calendario; martes suele ser día normal). Caminar hasta el <em>Gran Trianón</em> y <em>Petit Trianón</em> (el refugio íntimo de María Antonieta, entrada combinada). Hay servicio de tren turístico interno o bicicletas.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:30</span>
+                <span class="item__head"><span class="item__title">Regreso a París</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">RER C de vuelta. Sale cada 15 min aprox.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:00</span>
+                <span class="item__head"><span class="item__title">Cena tranquila</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Día con mucha caminata por los jardines. Cena cómoda cerca del hospedaje o en zona Saint-Martin.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- PARÍS DÍA V — MIÉRCOLES 3 JUNIO (Orsay + Orangerie) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día V</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Miércoles</em> 3 de junio</h3>
+            <p class="day__theme">Impresionismo: Musée d'Orsay + L'Orangerie — Cena de despedida</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:30</span>
+                <span class="item__head"><span class="item__title">Desayuno y metro a Orsay</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">RER C a Musée d'Orsay, o metro línea 12 a Solférino.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">11:00</span>
+                <span class="item__head">
+                  <span class="item__title">Musée d'Orsay</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2,5 horas</span>
+                <p class="item__notes">Antigua estación de tren convertida en museo. <strong>La colección impresionista más importante del mundo</strong>: Monet, Manet, Degas, Renoir, Cézanne, Van Gogh (<em>La habitación en Arlés</em>, autorretratos), Gauguin, Toulouse-Lautrec. La gran sala bajo el reloj es icónica. Almuerzo opcional en el restaurante del museo (deco original).</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+d%27Orsay" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:30</span>
+                <span class="item__head"><span class="item__title">Almuerzo ligero</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">Algo rápido cerca del Orsay o en camino al Orangerie (10 min a pie cruzando el Sena). Crêpe, sandwich, café.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:00</span>
+                <span class="item__head">
+                  <span class="item__title">Musée de l'Orangerie</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Pequeño y mágico. Las dos salas ovaladas con los <strong>Nenúfares de Monet</strong> (<em>Nymphéas</em>) — el propio Monet diseñó las salas, una experiencia inmersiva única (anterior a las "experiencias inmersivas" actuales por un siglo). Abajo: Cézanne, Picasso, Modigliani, Renoir.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e+de+l%27Orangerie" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:30</span>
+                <span class="item__head"><span class="item__title">Paseo Saint-Germain-des-Prés</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2,5 horas</span>
+                <p class="item__notes">Cruzar el Sena por el Pont des Arts. Caminar por <em>Saint-Germain-des-Prés</em>: el barrio existencialista de Sartre y Simone de Beauvoir. Café en <em>Les Deux Magots</em> o <em>Café de Flore</em> (caros pero parte del rito). Boutiques, galerías, Jardín de Luxemburgo (precioso al atardecer).</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Jardin+du+Luxembourg+Paris" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:00</span>
+                <span class="item__head"><span class="item__title">Tiempo para compras o descanso</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Última oportunidad para compras. Galeries Lafayette (techo de vidrio espectacular), Le Bon Marché, o vintage en el Marais. O volver al hospedaje a descansar y empacar para la madrugada brutal.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:30</span>
+                <span class="item__head"><span class="item__title">Cena de despedida parisina</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2-2,5 horas</span>
+                <p class="item__notes"><strong>Cena temprana</strong>: a las 23:00 tarde, hay que volver al hospedaje y tener todo listo para el taxi a las 3:00 AM. Opciones: <em>Septime</em> (1 estrella Michelin, reservar con meses), <em>Le Train Bleu</em> (Gare de Lyon, ambiente Belle Époque), <em>Bistrot Paul Bert</em> (clásico). O <em>Frenchie</em> si encuentran reserva.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">23:00</span>
+                <span class="item__head"><span class="item__title">Empacar y dormir poco</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~3 horas de sueño</span>
+                <p class="item__notes"><strong>Reservar taxi a CDG para las 3:00 AM</strong> (Bolt o G7). Considerar si vale la pena dormir o quedarse despiertos. Las maletas listas.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- PARÍS DÍA VI — JUEVES 4 JUNIO (madrugada al aeropuerto) -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día VI</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Jueves</em> 4 de junio</h3>
+            <p class="day__theme">Madrugada al aeropuerto — Vuelo a Roma (06:10)</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">03:00</span>
+                <span class="item__head">
+                  <span class="item__title">Taxi a CDG</span>
+                  <span class="item__status item__status--booking">Reservar</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">45 min</span>
+                <p class="item__notes">Bolt o G7. Reservar con anticipación. A esta hora hay poco tráfico, llegada al aeropuerto ~03:45.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">04:00</span>
+                <span class="item__head"><span class="item__title">Check-in en CDG</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Aeropuerto Charles de Gaulle. Café antes del vuelo. Posibilidad de dormir un poco en la sala.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">06:10</span>
+                <span class="item__head">
+                  <span class="item__title">Vuelo París → Roma (Fiumicino)</span>
+                  <span class="item__status item__status--confirmed">Vuelo</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas — llegada 08:10</span>
+                <p class="item__notes">Adiós a París, bienvenidos de vuelta a Roma.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- RESERVAS PARÍS -->
+    <section class="bookings" aria-labelledby="reservas-paris">
+      <h3 class="bookings__title" id="reservas-paris">Reservas &amp; pendientes</h3>
+      <p class="bookings__subtitle">Estado actual de las reservas para París</p>
+
+      <div class="bookings__grid">
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--confirmed">
+            <span class="booking-col__title-dot"></span>
+            Confirmadas
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Hospedaje — 5 Rue du 8 Mai 1945</strong><span>30 de mayo al 4 de junio</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Museo del Louvre</strong><span>Domingo 31 · 09:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Palacio de Versalles</strong><span>Martes 2 · 12:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Musée d'Orsay</strong><span>Miércoles 3 · 11:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Musée de l'Orangerie</strong><span>Miércoles 3 · 14:00</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Vuelo París → Roma</strong><span>Jueves 4 · 06:10 → 08:10</span></div></li>
+          </ul>
+        </div>
+
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--pending">
+            <span class="booking-col__title-dot"></span>
+            Por reservar
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Taxi al CDG (jueves 4)</strong><span>3:00 AM · Bolt / G7</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Torre Eiffel (opcional)</strong><span>Lunes 1 · subir requiere reserva online</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cenas (sábado, domingo, lunes, martes)</strong></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena de despedida (miércoles 3)</strong><span>Lugar especial · reservar con anticipación</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <div class="city-divider"><hr class="city-divider__line" /></div>
+
+  <!-- ============================================================
+       ROMA FINAL — 4 al 5 de junio
+       ============================================================ -->
+  <section class="city" id="roma-final" aria-labelledby="roma-final-title">
+    <div class="city__header">
+      <p class="city__number">Ciudad I · Regreso</p>
+      <h2 class="city__name" id="roma-final-title">Roma</h2>
+      <p class="city__dates">4 al 5 de Junio · Cierre del Viaje</p>
+    </div>
+
+    <p class="city__intro">
+      Dos días finales en Roma para cerrar el círculo: la ciudad por donde entramos y por donde
+      salimos. Aquí dejamos los mosaicos bizantinos de Santa Prassede al lado del hospedaje,
+      esquinas que no alcanzamos a ver la primera vez, una cena de despedida con vista al Coliseo
+      y la última caminata romana. El día final lo dictará el vuelo a Chile el viernes a las 20:25.
+    </p>
+
+    <div class="ornament" aria-hidden="true">
+      <span class="ornament__symbol">&#10086;</span>
+    </div>
+
+    <div class="city__controls">
+      <button class="city__control-btn" type="button" data-action="expand-days">Expandir todos los días</button>
+      <button class="city__control-btn" type="button" data-action="collapse-days">Colapsar todos los días</button>
+    </div>
+
+    <div class="days">
+
+      <!-- ROMA FINAL DÍA I — JUEVES 4 JUNIO -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día I</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Jueves</em> 4 de junio</h3>
+            <p class="day__theme">Llegada desde París — Mosaicos y atardecer al Coliseo</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">08:10</span>
+                <span class="item__head">
+                  <span class="item__title">Llegada Fiumicino</span>
+                  <span class="item__status item__status--confirmed">Vuelo</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">50 min</span>
+                <p class="item__notes">Llegada del vuelo desde París. Pasaporte, equipaje, salida.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:00</span>
+                <span class="item__head"><span class="item__title">Leonardo Express al centro</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Tren directo a Termini (€14, 32 min) + taxi corto al hospedaje (~€10). Total ~1 hora.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">10:00</span>
+                <span class="item__head">
+                  <span class="item__title">Llegada al hospedaje</span>
+                  <span class="item__status item__status--confirmed">Reservado</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min — Via di Santa Prassede 22</span>
+                <p class="item__notes">Dejar maletas. El cuarto puede no estar listo, dejar bagajes igualmente.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Via+di+Santa+Prassede+22+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">10:30</span>
+                <span class="item__head"><span class="item__title">Check-in y descanso</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Ducha y breve respiro del vuelo y de la noche sin dormir.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">11:30</span>
+                <span class="item__head"><span class="item__title">Brunch tardío en Monti</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">A 5 min caminando. Cafés tranquilos: <em>Forno Monti</em>, <em>Roscioli Caffè</em>, o algo en Piazza della Madonna dei Monti.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:00</span>
+                <span class="item__head"><span class="item__title">Basílica di Santa Prassede</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora — gratis</span>
+                <p class="item__notes">Literalmente al lado del hospedaje. Joya escondida con <strong>los mejores mosaicos bizantinos del siglo IX de Roma</strong> en la Capilla de San Zeno.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Basilica+di+Santa+Prassede+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">14:00</span>
+                <span class="item__head"><span class="item__title">Almuerzo lento en Monti</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Sin apuro. <em>Trattoria Vecchia Roma</em>, <em>La Carbonara</em>, o algo casual.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:30</span>
+                <span class="item__head"><span class="item__title">Tarde libre — descanso</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2,5 horas</span>
+                <p class="item__notes">Siesta, lectura, descanso en el hospedaje. Aún quedan muchos días por delante.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:00</span>
+                <span class="item__head"><span class="item__title">Caminata hacia el Coliseo</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">15 min a pie por Via Cavour. Caminata romana con luz de tarde.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">18:30</span>
+                <span class="item__head"><span class="item__title">Colle Oppio + Via dei Fori Imperiali</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Parque elevado sobre el Coliseo. Vista directa al anfiteatro, casi sin turistas. Después bajar por la Via dei Fori Imperiali al atardecer (~20:45 en junio). Luz mágica.</p>
+                <a class="item__map" href="https://www.google.com/maps/search/?api=1&query=Parco+del+Colle+Oppio+Roma" target="_blank" rel="noopener">Ver en mapa</a>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:30</span>
+                <span class="item__head"><span class="item__title">Aperitivo en Monti</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">Último Spritz romano antes de cenar.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">21:00</span>
+                <span class="item__head"><span class="item__title">Cena cerca del hospedaje</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Algo confortable después del día largo. <em>Trattoria Monti</em> (clásico romano refinado, reservar), <em>La Carbonara</em>, o <em>Pasta Imperiale</em>.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+      <!-- ROMA FINAL DÍA II — VIERNES 5 JUNIO -->
+      <details class="day">
+        <summary class="day__summary">
+          <span class="day__number">Día II</span>
+          <div class="day__heading">
+            <h3 class="day__date"><em>Viernes</em> 5 de junio</h3>
+            <p class="day__theme">Despedida tranquila — Vuelo a Santiago (20:25)</p>
+          </div>
+          <span class="day__indicator" aria-hidden="true"></span>
+        </summary>
+        <div class="day__body">
+          <div class="day__controls">
+            <button class="day__control-btn" type="button" data-action="expand">Expandir paradas</button>
+            <button class="day__control-btn" type="button" data-action="collapse">Colapsar paradas</button>
+          </div>
+          <div class="day__items">
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">09:30</span>
+                <span class="item__head"><span class="item__title">Desayuno y empacar</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1,5 horas</span>
+                <p class="item__notes">Último desayuno italiano. Cornetto y café. Revisar maletas.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">11:00</span>
+                <span class="item__head"><span class="item__title">Última caminata — opciones</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">Opciones tranquilas, sin entrar a museos (es viernes y el vuelo es a las 20:25): <br><strong>(A)</strong> Aventino: <em>Giardino degli Aranci</em> + <em>Ojo de la cerradura de la Orden de Malta</em>. <br><strong>(B)</strong> Barrio de Testaccio + <em>Mercato Testaccio</em> (almuerzo perfecto ahí). <br><strong>(C)</strong> Compras finales en Via dei Condotti o Via del Corso. <br><strong>(D)</strong> Solo café y vagabundeo por el Centro Storico.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">13:00</span>
+                <span class="item__head"><span class="item__title">Almuerzo de despedida</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">2 horas</span>
+                <p class="item__notes">El último almuerzo italiano. <em>Mercato Testaccio</em> es muy recomendable (Mordi e Vai legendario), pero si prefieren algo formal: <em>Roscioli</em>, <em>Armando al Pantheon</em>, o cualquier lugar querido del viaje.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">15:00</span>
+                <span class="item__head"><span class="item__title">Vuelta al hospedaje</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">1 hora</span>
+                <p class="item__notes">Recoger maletas, check-out final. Último café romano en el barrio.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">16:00</span>
+                <span class="item__head"><span class="item__title">Check-out y salida al aeropuerto</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">30 min</span>
+                <p class="item__notes">Check-out formal. Confirmar facturas. Taxi a Termini o caminata corta para tomar Leonardo Express.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">16:30</span>
+                <span class="item__head"><span class="item__title">Leonardo Express a Fiumicino</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~1 hora</span>
+                <p class="item__notes">Termini → Fiumicino (32 min, €14). Llegada al aeropuerto ~17:30.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">17:30</span>
+                <span class="item__head"><span class="item__title">Check-in en Fiumicino</span></span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~3 horas</span>
+                <p class="item__notes">Check-in para vuelo internacional (abre 3h antes). Despachar maletas, control de seguridad, control de pasaportes. Sala de espera.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">20:25</span>
+                <span class="item__head">
+                  <span class="item__title">Vuelo Roma → Madrid</span>
+                  <span class="item__status item__status--confirmed">Vuelo</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~2,5 horas — llegada 23:00 MAD</span>
+                <p class="item__notes">Primer tramo del regreso. Escala en Madrid de ~1 hora.</p>
+              </div>
+            </details>
+
+            <details class="item">
+              <summary class="item__summary">
+                <span class="item__time">23:59</span>
+                <span class="item__head">
+                  <span class="item__title">Vuelo Madrid → Santiago</span>
+                  <span class="item__status item__status--confirmed">Vuelo</span>
+                </span>
+                <span class="item__indicator" aria-hidden="true"></span>
+              </summary>
+              <div class="item__body">
+                <span class="item__duration">~14 horas — llegada sábado 6 · 07:25 SCL</span>
+                <p class="item__notes">Casa. Dormir todo lo que se pueda en el avión.</p>
+              </div>
+            </details>
+
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+    <!-- RESERVAS ROMA FINAL -->
+    <section class="bookings" aria-labelledby="reservas-roma-final">
+      <h3 class="bookings__title" id="reservas-roma-final">Reservas &amp; pendientes</h3>
+      <p class="bookings__subtitle">Cierre del viaje</p>
+
+      <div class="bookings__grid">
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--confirmed">
+            <span class="booking-col__title-dot"></span>
+            Confirmadas
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Vuelo París → Roma</strong><span>Jueves 4 · 06:10 → 08:10</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Hospedaje — Via di Santa Prassede 22</strong><span>4 al 5 de junio</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--check">✓</span><div class="booking-list__content"><strong>Vuelo Roma → Madrid → Santiago</strong><span>Viernes 5 · 20:25 → Sábado 6 · 07:25</span></div></li>
+          </ul>
+        </div>
+
+        <div class="booking-col">
+          <h4 class="booking-col__title booking-col__title--pending">
+            <span class="booking-col__title-dot"></span>
+            Por reservar
+          </h4>
+          <ul class="booking-list">
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Cena jueves 4</strong><span>Trattoria Monti / La Carbonara</span></div></li>
+            <li><span class="booking-list__mark booking-list__mark--dot">●</span><div class="booking-list__content"><strong>Almuerzo viernes 5</strong><span>Mercato Testaccio / Roscioli / favorito del viaje</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </section>
+
+  <footer>
+    <p>Hecho con <span class="heart">❤</span> para el primer viaje a Europa</p>
+    <p>22 de Mayo &mdash; 6 de Junio · 2026</p>
+  </footer>
+
+  <script>
+    // Controles a nivel ciudad: expandir/colapsar TODOS los días de esa ciudad
+    document.querySelectorAll('.city').forEach(function(city) {
+      var days = city.querySelectorAll(':scope > .days > details.day');
+      city.querySelectorAll(':scope > .city__controls .city__control-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var action = btn.getAttribute('data-action');
+          days.forEach(function(day) {
+            if (action === 'expand-days') {
+              day.setAttribute('open', '');
+            } else if (action === 'collapse-days') {
+              day.removeAttribute('open');
+            }
+          });
+        });
+      });
+    });
+
+    // Controles a nivel día: expandir/colapsar TODAS las paradas de ese día
+    document.querySelectorAll('details.day').forEach(function(day) {
+      var items = day.querySelectorAll('details.item');
+      day.querySelectorAll('.day__controls .day__control-btn').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var action = btn.getAttribute('data-action');
+          items.forEach(function(item) {
+            if (action === 'expand') {
+              item.setAttribute('open', '');
+            } else {
+              item.removeAttribute('open');
+            }
+          });
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
